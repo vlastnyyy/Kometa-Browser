@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deep">#120F1C</color>
+    <color name="bar">#1D1730</color>
+    <color name="card">#2A2142</color>
+    <color name="ink">#EFEAFF</color>
+    <color name="dim">#8F86AD</color>
+    <color name="pink">#FF7AC8</color>
+    <color name="glow">#C3B1FF</color>
+</resources>
